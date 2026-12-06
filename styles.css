@@ -2,4 +2,8 @@ h1{
   color: blue;
   font-family: "Consolas";
   background-color: red;
+  text-align: center;
+  border-color: green;
+  border-radius: 25px;
+  border-width: 10px;
 }
